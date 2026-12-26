@@ -1,0 +1,4 @@
+sentence-transformers>=3.3,<6
+faster-whisper>=1.1,<2
+Pillow
+numpy
